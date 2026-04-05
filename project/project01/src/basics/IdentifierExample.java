@@ -3,7 +3,7 @@ package basics;
 
 /**
  * IdentifierExample
- * 
+ * <p>
  * This class demonstrates the use of identifiers in Java, including naming conventions and rules.
  */
 public class IdentifierExample {
